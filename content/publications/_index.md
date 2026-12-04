@@ -23,7 +23,7 @@ sections:
             - *Paper Award, STAI-X 2026 (one of 9 awards selected from all 54 accepted papers)*
         6. **Jungang Zou** and Liangyuan Hu (2026+). Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies. Major revision, *Computational Statistics and Data Analysis*.  
             [[R package](https://cran.r-project.org/web/packages/SBMTrees/index.html)]
-        7. **Jungang Zou**, Sijian Wang, and Qixuan Chen (2026+). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. Minor revision and resubmitted, *Statistics in Medicine*.  
+        7. **Jungang Zou**, Sijian Wang, and Qixuan Chen (2026+). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. *Statistics in Medicine*, in press.  
             [[arXiv](https://arxiv.org/abs/2211.00114)] [[R package](https://cran.r-project.org/web/packages/BMIselect/index.html)]
             - *ASA Student Paper Competition Award, GSS/SRMS/SSS Sections, JSM 2026*
         8. Keming Zhang, Yaoyao Li, **Jungang Zou**, Sijian Wang, Bernadette A. Fausto, and Liangyuan Hu (2026). Multi-Level Variable Selection Using a BART-Enhanced Mixed-Effects Framework. *Statistics in Medicine*, 45: e70593.  
