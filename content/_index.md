@@ -35,7 +35,7 @@ sections:
     content:
       title: "News"
       text: |
-        - **Dec 2026** — Our paper *Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data* was accepted for publication in *Statistics in Medicine*.
+        - **Dec 2026** — Our paper *Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data* was accepted for publication in **Statistics in Medicine**.
         - **Dec 2026** — Invited talk on AI4BayesCode at the Technology and Artificial Intelligence Learning Seminar (TAILS), Montana State University.
         - **Nov 2026** — Invited talk on AI4BayesCode, with Qixuan Chen and Alex Ziyu Jiang, at the TRAIL AI Research Studio, Translational AI Laboratory, Columbia University Mailman School of Public Health.
         - **Aug 2026** — Invited talk on Bayesian propensity score predictive inference at the SILVER Lab Meeting, Department of Epidemiology and Public Health, University of Maryland School of Medicine.
