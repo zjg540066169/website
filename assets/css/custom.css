@@ -113,3 +113,15 @@ section.blox-markdown .prose > :first-child {
 #section-resume-awards .prose {
   text-wrap: pretty;
 }
+/* Award titles that link to a page: link color and underline on hover. */
+#section-resume-awards a h5 {
+  transition: color 0.15s;
+}
+#section-resume-awards a:hover h5 {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dark #section-resume-awards a:hover h5 {
+  color: var(--color-primary-400);
+}

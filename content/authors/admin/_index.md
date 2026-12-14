@@ -111,6 +111,7 @@ awards:
     summary: |
       For *Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data*.
   - title: Outstanding Doctoral Teaching Assistant Award
+    url: https://www.publichealth.columbia.edu/file/20126/download?token=dCojEuXC
     awarder: Department of Biostatistics, Columbia University
     date: '2026-06-30'
     date_start: '2026-06-30'
