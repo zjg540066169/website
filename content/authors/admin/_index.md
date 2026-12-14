@@ -47,7 +47,6 @@ interests:
   - AI for Statistics
   - Causal Inference
   - Missing Data
-  - Survey Analysis
 
 education:
   - area: Ph.D. in Biostatistics (expected May 2027)
