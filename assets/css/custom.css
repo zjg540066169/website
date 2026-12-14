@@ -93,3 +93,19 @@ section.blox-markdown .prose > :first-child {
 #section-resume-biography-3 .grid.xl\:grid-cols-3 > .group {
   padding: 0.75rem 1.25rem;
 }
+
+/* Skills: size the two columns to their content and center the pair under the title,
+   so the block is not weighted to the left; each skill stays on one line, with the
+   icon vertically centered on the text. */
+@media (min-width: 768px) {
+  #section-resume-skills .grid {
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 6rem;
+    max-width: none;
+  }
+}
+#section-resume-skills .skills-content {
+  display: flex;
+  align-items: center;
+}
