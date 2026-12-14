@@ -6,7 +6,7 @@ sections:
   - block: markdown
     id: ta
     content:
-      title: "Teaching Assistant, Columbia University"
+      title: "Teaching Assistant, Department of Biostatistics, Columbia University"
       text: |
         **Fall 2026** – *Clinical Trial Methodology (P8142)*  
         **Spring 2026** – *Data Science II (P8106)*  
