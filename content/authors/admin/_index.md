@@ -97,12 +97,14 @@ skills:
 #   `date_start` is used by the Awards block for sorting (newest first).
 awards:
   - title: Paper Award, STAI-X
+    url: https://statsupai.org/STAIX2026/awards.html
     awarder: STAI-X 2026
     date_start: '2026-08-01'
     icon: hero/trophy
     summary: |
       One of 9 awards selected from all 54 accepted papers, for *AI4BayesCode: From Natural Language Descriptions to Validated Modular Stateful Bayesian Samplers*.
   - title: ASA Student Paper Competition Award, GSS/SRMS/SSS Sections
+    url: https://community.amstat.org/surveyresearchmethodssection/programs/awards/student-paper
     awarder: JSM 2026
     date_start: '2026-08-03'
     icon: hero/trophy
@@ -114,16 +116,21 @@ awards:
     date_start: '2026-06-30'
     icon: hero/trophy
   - title: Travel Award, IMSI Workshop on New Horizons on Model Transportability and Data Integration
+    url: https://www.imsi.institute/activities/new-horizons-on-model-transportability-and-data-integration/
     awarder: Institute for Mathematical and Statistical Innovation (IMSI)
     date: '2026-06-01'
     date_start: '2026-06-01'
     icon: hero/trophy
+    summary: |
+      For *Bayesian Propensity Score Predictive Inference for Extending Trial Findings to Target Populations*.
   - title: Travel Award, 14th International Conference on Bayesian Nonparametrics
     url: https://bnp14.org/
     awarder: International Society for Bayesian Analysis (ISBA)
     date: '2025-06-23'
     date_start: '2025-06-23'
     icon: hero/trophy
+    summary: |
+      For *Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies*.
 ---
 
 I am a fifth-year Ph.D. candidate in Biostatistics at Columbia University, advised by Dr. Qixuan Chen. I also work closely with Dr. Liangyuan Hu at Rutgers University. I received my M.S. in Biostatistics from Columbia University in 2022 and my B.E. in Computer Software Engineering from Xiamen University in 2019.

@@ -109,3 +109,7 @@ section.blox-markdown .prose > :first-child {
   display: flex;
   align-items: center;
 }
+/* Award notes: avoid leaving one word alone on the last line. */
+#section-resume-awards .prose {
+  text-wrap: pretty;
+}
