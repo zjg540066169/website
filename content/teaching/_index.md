@@ -8,8 +8,6 @@ sections:
     content:
       title: "Teaching Assistant, Columbia University"
       text: |
-        Recipient of the 2026 **Outstanding Doctoral Teaching Assistant Award**, Department of Biostatistics, Columbia University.
-
         **Fall 2026** – *Clinical Trial Methodology (P8142)*  
         **Spring 2026** – *Data Science II (P8106)*  
         **Fall 2025** – *Analysis of Health Surveys (P8123)*  
@@ -21,7 +19,9 @@ sections:
         **Summer 2023** – *Statistical Analysis with Missing Data Workshop*  
         **Spring 2023** – *Statistical Inference (P8109)*  
         **Fall 2022** – *Applied Regression II (P8110)*  
-        **Fall 2021** – *Analysis of Health Surveys (P8123)*  
+        **Fall 2021** – *Analysis of Health Surveys (P8123)*
+
+        Received the **Outstanding Doctoral Teaching Assistant Award**, Department of Biostatistics, Columbia University, 2026.
 
   - block: markdown
     id: mentoring
