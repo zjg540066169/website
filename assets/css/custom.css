@@ -14,3 +14,59 @@ section.blox-markdown .max-w-prose {
     white-space: nowrap;
   }
 }
+
+/* Desktop density. The theme defaults (20px text with 1.8 line height on wide screens,
+   96px padding above and below every section, large award cards) leave large blank
+   areas on a computer screen. Values below follow ke-zhu.github.io (about 27px lines). */
+section.hbb-section {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+section.blox-markdown .prose {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+section.blox-markdown .prose li {
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+section.blox-markdown .prose li > ul,
+section.blox-markdown .prose li > ol {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+section.blox-markdown .prose :is(h2, h3) {
+  margin-top: 1.6em;
+  margin-bottom: 0.6em;
+}
+
+/* Awards: compact cards. */
+#section-resume-awards .gap-6 {
+  gap: 0.75rem;
+}
+#section-resume-awards .p-6 {
+  padding: 1rem 1.25rem;
+}
+#section-resume-awards h5 {
+  font-size: 1.125rem;
+  margin-bottom: 0.35rem;
+}
+#section-resume-awards .w-7.h-7 {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+#section-resume-awards .max-w-prose {
+  max-width: 60rem;
+}
+section.blox-markdown .prose > :first-child {
+  margin-top: 0;
+}
+
+/* Awards: two columns on screens 768px and wider; one column on phones. */
+@media (min-width: 768px) {
+  #section-resume-awards .w-full.flex.flex-col.gap-6 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

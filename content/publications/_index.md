@@ -18,7 +18,7 @@ sections:
             - *ASA Student Paper Competition Award, GSS/SRMS/SSS Sections, JSM 2026*
         2. **Jungang Zou** and Liangyuan Hu (2026+). Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies. Revision submitted, *Computational Statistics and Data Analysis*.  
             [[R package](https://cran.r-project.org/web/packages/SBMTrees/index.html)]
-        3. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2026+). AI4BayesCode: From Natural Language Descriptions to Validated Modular Stateful Bayesian Samplers. Revision, *Journal of the American Statistical Association*.  
+        3. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2026+). AI4BayesCode: From Natural Language Descriptions to Validated Modular Stateful Bayesian Samplers. Moderate revision, *Journal of the American Statistical Association*.  
             [[arXiv](https://arxiv.org/abs/2605.18476)] [[Website](https://zjg540066169.github.io/AI4BayesCode-hub/)]
             - *Paper Award, STAI-X 2026 (one of 9 awards selected from all 54 accepted papers)*
         4. **Jungang Zou**, Joseph E. Schwartz, Roderick Little, Nathalie Moise, and Qixuan Chen (2026+). Bayesian Propensity Score Predictive Inference for Extending Trial Findings to Target Populations. Under review, *The Annals of Applied Statistics*.  
