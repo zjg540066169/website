@@ -125,3 +125,12 @@ section.blox-markdown .prose > :first-child {
 .dark #section-resume-awards a:hover h5 {
   color: var(--color-primary-400);
 }
+/* Text blocks: avoid leaving one word or one link alone on the last line. */
+section.blox-markdown .prose :is(p, li) {
+  text-wrap: pretty;
+}
+/* Software list: each entry keeps its links together at the end of the line; when they
+   do not fit, the whole link group moves to the next line (no balancing of the text). */
+#software .prose li {
+  text-wrap: wrap;
+}
