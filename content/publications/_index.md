@@ -11,10 +11,12 @@ sections:
     content:
       title: "Manuscripts"
       text: |
+        (\* indicates corresponding author)
+
         ### Statistical Methodology
 
-        1. **Jungang Zou**, Sijian Wang, and Qixuan Chen (2026+). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. *Statistics in Medicine*, in press. DOI: 10.1002/sim.70864.  
-            [[arXiv](https://arxiv.org/abs/2211.00114)] [[R package](https://cran.r-project.org/web/packages/BMIselect/index.html)]
+        1. **Jungang Zou**\*, Sijian Wang, and Qixuan Chen (2026). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. *Statistics in Medicine*, 45(28–30): e70864.  
+            [[Paper](https://doi.org/10.1002/sim.70864)] [[arXiv](https://arxiv.org/abs/2211.00114)] [[R package](https://cran.r-project.org/web/packages/BMIselect/index.html)]
             - *ASA Student Paper Competition Award, GSS/SRMS/SSS Sections, JSM 2026*
         2. **Jungang Zou** and Liangyuan Hu (2026+). Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies. Revision submitted, *Computational Statistics and Data Analysis*.  
             [[R package](https://cran.r-project.org/web/packages/SBMTrees/index.html)]
