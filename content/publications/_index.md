@@ -11,7 +11,7 @@ sections:
     content:
       title: "Manuscripts"
       text: |
-        (\* indicates corresponding author)
+        \* indicates corresponding author
 
         ### Statistical Methodology
 
