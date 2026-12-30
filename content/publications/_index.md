@@ -15,16 +15,16 @@ sections:
 
         ### Statistical Methodology
 
-        1. **Jungang Zou**\*, Sijian Wang, and Qixuan Chen (2026). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. *Statistics in Medicine*, 45(28–30): e70864.  
-            [[Paper](https://doi.org/10.1002/sim.70864)] [[arXiv](https://arxiv.org/abs/2211.00114)] [[R package](https://cran.r-project.org/web/packages/BMIselect/index.html)]
-            - *ASA Student Paper Competition Award, GSS/SRMS/SSS Sections, JSM 2026*
-        2. **Jungang Zou** and Liangyuan Hu (2026+). Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies. Revision submitted, *Computational Statistics and Data Analysis*.  
-            [[R package](https://cran.r-project.org/web/packages/SBMTrees/index.html)]
-        3. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2026+). AI4BayesCode: From Natural Language Descriptions to Validated Modular Stateful Bayesian Samplers. Moderate revision, *Journal of the American Statistical Association*.  
+        1. **Jungang Zou**, Joseph E. Schwartz, Roderick Little, Nathalie Moise, and Qixuan Chen (2026+). Bayesian Propensity Score Predictive Inference for Extending Trial Findings to Target Populations. Under review, *The Annals of Applied Statistics*.  
+            [[arXiv](https://arxiv.org/abs/2610.31915)] [[R package](https://cran.r-project.org/web/packages/PSPI/index.html)]
+        2. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2026+). AI4BayesCode: From Natural Language Descriptions to Validated Modular Stateful Bayesian Samplers. Moderate revision, *Journal of the American Statistical Association*.  
             [[arXiv](https://arxiv.org/abs/2605.18476)] [[Website](https://zjg540066169.github.io/AI4BayesCode-hub/)]
             - *Paper Award, STAI-X 2026 (one of 9 awards selected from all 54 accepted papers)*
-        4. **Jungang Zou**, Joseph E. Schwartz, Roderick Little, Nathalie Moise, and Qixuan Chen (2026+). Bayesian Propensity Score Predictive Inference for Extending Trial Findings to Target Populations. Under review, *The Annals of Applied Statistics*.  
-            [[arXiv](https://arxiv.org/abs/2610.31915)] [[R package](https://cran.r-project.org/web/packages/PSPI/index.html)]
+        3. **Jungang Zou** and Liangyuan Hu (2026+). Nonparametric Bayesian Additive Regression Trees for Prediction and Missing Data Imputation in Longitudinal Studies. Major revision submitted, *Computational Statistics and Data Analysis*.  
+            [[R package](https://cran.r-project.org/web/packages/SBMTrees/index.html)]
+        4. **Jungang Zou**\*, Sijian Wang, and Qixuan Chen (2026). Bayesian MI-LASSO for Variable Selection on Multiply-Imputed Data. *Statistics in Medicine*, 45(28–30): e70864.  
+            [[Paper](https://doi.org/10.1002/sim.70864)] [[arXiv](https://arxiv.org/abs/2211.00114)] [[R package](https://cran.r-project.org/web/packages/BMIselect/index.html)]
+            - *ASA Student Paper Competition Award, GSS/SRMS/SSS Sections, JSM 2026*
         5. Keming Zhang, Yaoyao Li, **Jungang Zou**, Sijian Wang, Bernadette A. Fausto, and Liangyuan Hu (2026). Multi-Level Variable Selection Using a BART-Enhanced Mixed-Effects Framework. *Statistics in Medicine*, 45: e70593.  
             [[Paper](https://doi.org/10.1002/sim.70593)]
         6. Sharifa Z. Williams, **Jungang Zou**, Yutao Liu, Yajuan Si, Sandro Galea, and Qixuan Chen (2024). Improving Survey Inference Using Administrative Records without Releasing Individual-Level Continuous Data. *Statistics in Medicine*, 43(30): 5803–5813.  
@@ -36,9 +36,9 @@ sections:
 
         ### Working Papers
 
-        1. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2026+). Bayesian Federated Nonlinear Variable Selection under Site Heterogeneity with Unknown Sharing Structure. In preparation.
-        2. Yiheng Wei, **Jungang Zou**, and Qixuan Chen (2026+). MetaBART: Bayesian Additive Regression Trees for Meta-Regression and Generalization from Aggregate Data to Target Populations. In preparation.
-        3. **Jungang Zou**, Yudan Zou, and Liangyuan Hu (2026+). A Bayesian Iterative Conditional Expectation G-Formula for Causal Survival Analysis under Dynamic Treatment Strategies. In preparation.
+        1. **Jungang Zou**, Alex Ziyu Jiang, and Qixuan Chen (2027+). Federated Bayesian Nonlinear Variable Selection Across Heterogeneous Sites: An Application to ICU Length of Stay. In preparation.
+        2. Yiheng Wei, **Jungang Zou**, and Qixuan Chen (2027+). MetaBART: Bayesian Additive Regression Trees for Meta-Regression and Generalization from Aggregate Data to Target Populations. In preparation.
+        3. **Jungang Zou**, Yudan Zou, and Liangyuan Hu (2027+). A Bayesian Iterative Conditional Expectation G-Formula for Causal Survival Analysis under Dynamic Treatment Strategies. In preparation.
 
         ### Collaborative Research
 
